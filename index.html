@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Inventory</title>
+<meta name="apple-mobile-web-app-title" content="Inventory">
+<meta name="theme-color" content="#1b22a3">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<script>
+// Opened from the home screen icon: go straight to the inventory app.
+// Opened with ?add (from the app's "Get the app icon" button): stay, show how to add the icon,
+// and drop ?add from the address so the saved icon opens the app directly.
+var APP = 'https://script.google.com/macros/s/AKfycby7piNr3cC1eX9_JO4YNyAjvfajzGW55-B2wvKQH0ry6SYhOjEAFEUioLGHf3b-WceX/exec';
+var ADD = /[?&]add\b/.test(location.search);
+if (!ADD) location.replace(APP);
+else if (history.replaceState) history.replaceState(null, '', location.pathname);
+</script>
+<style>
+:root{color-scheme:light dark}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f3f4fa;color:#11142a}
+.band{background:#1b22a3;color:#fff;padding:32px 20px 26px}
+.w{max-width:520px;margin:0 auto}
+.band img{width:72px;height:72px;border-radius:16px;display:block}
+h1{font-size:26px;line-height:1.2;margin:14px 0 0}
+.band p{margin:6px 0 0;color:#d6d8f6;font-size:15px}
+.c{padding:18px 20px 32px}
+.card{background:#fff;border:1px solid #dcdfea;border-radius:16px;padding:16px 18px;margin-bottom:12px}
+h2{font-size:18px;margin:0 0 8px}
+ol{margin:0;padding-left:22px;line-height:1.6;font-size:16px}
+.go{display:block;text-align:center;background:#1b22a3;color:#fff;text-decoration:none;font-weight:700;font-size:16px;border-radius:12px;padding:15px;margin-top:6px}
+.note{font-size:14px;color:#575d74;margin-top:12px}
+@media (prefers-color-scheme:dark){body{background:#0e1120;color:#e7e9f5}.card{background:#161a30;border-color:#272c48}.note{color:#9da3bc}.band,.go{background:#4049d0}}
+</style>
+</head>
+<body>
+<noscript><p style="padding:20px">Open the inventory app: <a href="https://script.google.com/macros/s/AKfycby7piNr3cC1eX9_JO4YNyAjvfajzGW55-B2wvKQH0ry6SYhOjEAFEUioLGHf3b-WceX/exec">Inventory</a></p></noscript>
+<div class="band"><div class="w"><img src="apple-touch-icon.png" alt="Inventory app icon"><h1>Put Inventory on your Home Screen</h1><p>Do this once. Then tap the icon to open the app.</p></div></div>
+<div class="c"><div class="w">
+<div class="card"><h2>iPhone (Safari)</h2><ol><li>Tap the <b>Share</b> button (square with an arrow up).</li><li>Scroll down and tap <b>Add to Home Screen</b>.</li><li>Tap <b>Add</b>.</li></ol></div>
+<div class="card"><h2>Android (Chrome)</h2><ol><li>Tap the <b>⋮</b> menu at the top right.</li><li>Tap <b>Add to Home screen</b>.</li><li>Tap <b>Add</b>.</li></ol></div>
+<a class="go" href="https://script.google.com/macros/s/AKfycby7piNr3cC1eX9_JO4YNyAjvfajzGW55-B2wvKQH0ry6SYhOjEAFEUioLGHf3b-WceX/exec">Open the app</a>
+<p class="note">Already have an old icon? Delete it first: press and hold it, then Remove.</p>
+</div></div>
+</body>
+</html>
